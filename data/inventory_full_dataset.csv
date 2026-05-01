@@ -1,0 +1,47 @@
+id,category,region,policy_type,condition,rule,action,description,formula,parameters,source
+1,Electronics,APAC,Reorder Point,High demand variability,Increase safety stock,Increase by 20%,Handles uncertain demand,ROP = demand * lead_time + safety_stock,"demand,lead_time,safety_stock",reorder_policy.txt
+2,Electronics,US,Reorder Point,Stable demand,Use average demand,Maintain standard stock,Stable consumption pattern,ROP = demand * lead_time + safety_stock,"demand,lead_time,safety_stock",reorder_policy.txt
+3,Grocery,APAC,Reorder Point,Short lead time,Frequent ordering,Reduce batch size,Fast-moving items,ROP = demand * lead_time,"demand,lead_time",reorder_policy.txt
+4,Clothing,EU,Safety Stock,High uncertainty,Increase buffer,Add 25% extra stock,Seasonal demand,SS = Z * sigma * sqrt(lead_time),"Z,sigma,lead_time",safety_stock_policy.txt
+5,Electronics,Global,Safety Stock,Critical items,Maintain high stock,Keep 30% extra,Avoid stockouts,SS = Z * sigma * sqrt(lead_time),"Z,sigma,lead_time",safety_stock_policy.txt
+6,Grocery,US,Safety Stock,Low variability,Reduce safety stock,Decrease by 10%,Stable items,SS reduced,,safety_stock_policy.txt
+7,Electronics,APAC,Lead Time,Variable lead time,Add buffer,Increase ROP,Supplier delays,ROP increases,lead_time,lead_time_rules.txt
+8,Clothing,EU,Lead Time,Consistent lead time,Use average,No change,Stable suppliers,Standard formula,lead_time,lead_time_rules.txt
+9,Grocery,Global,Lead Time,Long delays,Escalate,Notify procurement,Delay risk,Increase stock,lead_time,lead_time_rules.txt
+10,Electronics,US,Promotion,High uplift,Increase stock,Add 40%,Promotion demand,Adjusted demand,demand,promotion_policy.txt
+11,Grocery,APAC,Promotion,Seasonal demand,Adjust forecast,Add 30%,Festival season,Demand boost,demand,promotion_policy.txt
+12,Clothing,EU,Promotion,Clearance sale,Reduce stock,Lower reorder,End of season,Stock clearance,,promotion_policy.txt
+13,Electronics,Global,Slow Moving,Low demand,Reduce frequency,Avoid overstock,Low turnover,No formula,,slow_moving_items.txt
+14,Grocery,US,Slow Moving,Perishable goods,Clear stock,Minimize waste,Expiry risk,No formula,,slow_moving_items.txt
+15,Clothing,APAC,Slow Moving,Outdated fashion,Discount,Clear inventory,Old trends,No formula,,slow_moving_items.txt
+16,Electronics,EU,High Demand,Fast-moving SKU,Increase reorder,Daily monitoring,High turnover,Dynamic ROP,demand,high_demand_policy.txt
+17,Grocery,Global,High Demand,Essential goods,Maintain stock,Frequent replenishment,High consumption,ROP dynamic,demand,high_demand_policy.txt
+18,Clothing,US,High Demand,Trending items,Boost stock,Increase 20%,Fashion trends,ROP increase,demand,high_demand_policy.txt
+19,Electronics,APAC,Supplier Delay,Delay >20%,Escalate,Notify team,Supplier issue,Increase SS,lead_time,supplier_delay_policy.txt
+20,Grocery,EU,Supplier Delay,Shortage risk,Increase stock,Add 15%,Supply chain issue,Buffer stock,lead_time,supplier_delay_policy.txt
+21,Clothing,Global,Supplier Delay,Repeated delays,Switch supplier,Alternate vendor,Risk mitigation,No formula,,supplier_delay_policy.txt
+22,Electronics,US,Escalation,Stockout risk >30%,Alert manager,Immediate action,Critical risk,Emergency reorder,,inventory_escalation.txt
+23,Grocery,APAC,Escalation,Demand spike,Trigger reorder,Urgent stock,Sudden demand,Emergency ROP,,inventory_escalation.txt
+24,Clothing,EU,Escalation,Inventory shortage,Notify team,Restock quickly,Stock gap,Urgent reorder,,inventory_escalation.txt
+25,Electronics,Global,Reorder Point,Long lead time,Increase ROP,Add buffer,Delay handling,ROP adjusted,lead_time,reorder_policy.txt
+26,Grocery,US,Reorder Point,Daily sales high,Frequent reorder,Reduce stockouts,Fast sales,ROP dynamic,demand,reorder_policy.txt
+27,Clothing,APAC,Reorder Point,Seasonal trend,Adjust demand,Increase stock,Seasonal spike,ROP increase,demand,reorder_policy.txt
+28,Electronics,EU,Safety Stock,Uncertain demand,Increase SS,Add 20%,Demand fluctuation,SS formula,"Z,sigma",safety_stock_policy.txt
+29,Grocery,Global,Safety Stock,Stable supply,Maintain SS,No change,Consistent supply,SS stable,,safety_stock_policy.txt
+30,Clothing,US,Safety Stock,High returns,Reduce SS,Avoid overstock,Returns risk,SS decrease,,safety_stock_policy.txt
+31,Electronics,APAC,Lead Time,Import delays,Increase buffer,Adjust ROP,Shipping delay,ROP increase,lead_time,lead_time_rules.txt
+32,Grocery,EU,Lead Time,Local suppliers,Reduce buffer,Stable supply,Short lead time,ROP stable,lead_time,lead_time_rules.txt
+33,Clothing,Global,Lead Time,Seasonal imports,Increase planning,Adjust reorder,Import timing,ROP adjust,lead_time,lead_time_rules.txt
+34,Electronics,US,Promotion,Flash sale,Increase stock,Add 50%,Short-term spike,Demand boost,demand,promotion_policy.txt
+35,Grocery,APAC,Promotion,Holiday demand,Adjust stock,Add 35%,Festival demand,Demand increase,demand,promotion_policy.txt
+36,Clothing,EU,Promotion,Discount sale,Reduce reorder,Clear stock,End season,Stock reduction,,promotion_policy.txt
+37,Electronics,Global,High Demand,Peak season,Increase supply,Add stock,High usage,ROP increase,demand,high_demand_policy.txt
+38,Grocery,US,High Demand,Daily essentials,Maintain stock,Frequent reorder,Daily usage,ROP dynamic,demand,high_demand_policy.txt
+39,Clothing,APAC,High Demand,Fashion trend,Boost inventory,Add 25%,Trending items,ROP increase,demand,high_demand_policy.txt
+40,Electronics,EU,Supplier Delay,Transport issue,Increase SS,Add 20%,Logistics delay,SS adjust,lead_time,supplier_delay_policy.txt
+41,Grocery,Global,Supplier Delay,Shortage,Find alternate,Backup supplier,Supply issue,No formula,,supplier_delay_policy.txt
+42,Clothing,US,Supplier Delay,Vendor issue,Escalate,Notify procurement,Vendor failure,Switch supplier,,supplier_delay_policy.txt
+43,Electronics,APAC,Escalation,Low stock alert,Notify manager,Immediate reorder,Critical stock,Emergency action,,inventory_escalation.txt
+44,Grocery,EU,Escalation,Stock depletion,Trigger alert,Restock,Inventory drop,Urgent reorder,,inventory_escalation.txt
+45,Clothing,Global,Escalation,Low availability,Notify team,Increase stock,Stock shortage,Immediate action,,inventory_escalation.txt
+50,Electronics,APAC,Reorder Point,Extreme volatility,Increase SS,Add 30%,Highly unstable demand,ROP adjusted,"demand,lead_time",reorder_policy.txt
